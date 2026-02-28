@@ -17,14 +17,14 @@
     "@oclif/parser": "^3.8.17",
     "@oclif/plugin-help": "^3.3.1",
     "@oclif/plugin-warn-if-update-available": "^2.1.1",
-    "ajv": "^6.12.2",
+    "ajv": "^6.14.0",
     "ajv-errors": "^1.0.1",
     "cli-ux": "^6.0.9",
     "flipper-pkg-lib": "0.0.0",
     "flipper-plugin-lib": "0.0.0",
     "fs-extra": "^11.1.1",
     "inquirer": "^8.2.4",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "recursive-readdir": "^2.2.3"
   },
   "devDependencies": {
